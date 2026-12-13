@@ -1,0 +1,4 @@
+# Install with: uv pip install --torch-backend=auto -r python/requirements.txt
+torch
+torchvision
+ultralytics
