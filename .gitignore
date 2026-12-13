@@ -1,0 +1,23 @@
+# Data and models: reproduce via scripts, never commit
+data/
+models/
+runs/
+*.onnx
+*.engine
+*.pt
+*.mp4
+
+# Build artifacts
+build/
+cmake-build-*/
+install/
+log/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Editors
+.vscode/
+.idea/
